@@ -30,6 +30,8 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
+            // Personal sideload build: signed with the local debug key so it installs directly.
+            signingConfig = signingConfigs.getByName("debug")
         }
     }
 
