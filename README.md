@@ -2,6 +2,8 @@
 
 **CareerLens** is a **100% offline, privacy-first native Android application** built with **Kotlin, Jetpack Compose (Material 3), Room SQLite, bundled Google ML Kit OCR, and on-device ONNX Runtime Mobile (`INT8`)**. It is tailored for the **Malaysian & regional job market** (with full multi-currency support) to track job applications, multi-round interviews, neural semantic resume-to-JD matching, notice period buyouts, and 4-year cumulative wealth & KWSP (EPF) projections.
 
+- **Latest Release APK (`v4.0.0`):** [GitHub Releases](https://github.com/Darren7218/CareerLens/releases)
+
 ---
 
 ## 🧠 New in v4.0: Offline Semantic Neural ATS & Resume Matcher (`.onnx`)
